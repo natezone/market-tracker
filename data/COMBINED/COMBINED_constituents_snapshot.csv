@@ -1044,8 +1044,7 @@ CVBF,CVB Financial Corp.,Financials,Regional Banks,S&P SmallCap 600
 CVCO,"Cavco Industries, Inc.",Consumer Discretionary,Homebuilding,S&P SmallCap 600
 CVI,"CVR Energy, Inc.",Energy,Oil & Gas Refining & Marketing,S&P SmallCap 600
 CVSA,Covista Inc.,Consumer Discretionary,Education Services,S&P SmallCap 600
-CWEN,"Clearway Energy, Inc. (Class C)",Utilities,Renewable Electricity,S&P SmallCap 600
-CWEN-A,"Clearway Energy, Inc. (Class A)",Utilities,Renewable Electricity,S&P SmallCap 600
+CWEN,"Clearway Energy, Inc.",Utilities,Renewable Electricity,S&P SmallCap 600
 CWK,Cushman & Wakefield plc,Real Estate,Real Estate Services,S&P SmallCap 600
 CWST,"Casella Waste Systems, Inc.",Industrials,Environmental & Facilities Services,S&P SmallCap 600
 CWT,California Water Service Group,Utilities,Water Utilities,S&P SmallCap 600
@@ -1365,7 +1364,8 @@ ROG,Rogers Corporation,Information Technology,Electronic Components,S&P SmallCap
 RRR,"Red Rock Resorts, Inc.",Consumer Discretionary,Casinos & Gaming,S&P SmallCap 600
 RSI,"Rush Street Interactive, Inc.",Consumer Discretionary,Casinos & Gaming,S&P SmallCap 600
 RUN,Sunrun,Industrials,Building Products,S&P SmallCap 600
-RUSHA,Rush Enterprises,Industrials,Construction Machinery & Heavy Transportation Equipment,S&P SmallCap 600
+RUSHA,Rush Enterprises (Class A),Industrials,Construction Machinery & Heavy Transportation Equipment,S&P SmallCap 600
+RUSHB,Rush Enterprises (Class B),Industrials,Construction Machinery & Heavy Transportation Equipment,S&P SmallCap 600
 RXO,"RXO, Inc.",Industrials,Cargo Ground Transportation,S&P SmallCap 600
 SAFE,"Safehold, Inc.",Real Estate,Other Specialized REITs,S&P SmallCap 600
 SABR,Sabre,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&P SmallCap 600
