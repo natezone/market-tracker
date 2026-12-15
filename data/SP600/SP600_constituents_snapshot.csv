@@ -207,7 +207,6 @@ FIVN,"Five9, Inc.",Information Technology,Application Software,"San Ramon, Calif
 FIZZ,National Beverage Corp.,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,"Fort Lauderdale, Florida",view,69891
 FLO,Flowers Foods,Consumer Staples,Packaged Foods & Meats,"Thomasville, Georgia",view,1128928
 FMC,FMC Corporation,Materials,Fertilizers & Agricultural Chemicals,"Philadelphia, Pennsylvania",view,37785
-FORM,"FormFactor, Inc.",Information Technology,Semiconductor Materials & Equipment,"Livermore, California",view,1039399
 FOXF,Fox Factory,Consumer Discretionary,Automotive Parts & Equipment,"Duluth, Georgia",view,1424929
 FRSH,Freshworks,Information Technology,Application Software,"San Mateo, California",view,1544522
 FRPT,Freshpet,Consumer Staples,Packaged Foods & Meats,"Bedminster, New Jersey",view,1611647
@@ -362,7 +361,7 @@ MXL,"MaxLinear, Inc.",Information Technology,Semiconductors,"Carlsbad, Californi
 MYRG,"MYR Group, Inc.",Industrials,Construction & Engineering,"Thornton, Colorado",view,700923
 NABL,"N-able, Inc.",Information Technology,Systems Software,"Wilmington, Delaware",view,1834488
 NATL,NCR Atleos,Financials,Transaction & Payment Processing Services,"Atlanta, Georgia",view,1974138
-NAVI,Navient,Financials,Consumer Finance,"Wilmington, Delaware",view,1593538
+NAVI,Navient,Financials,Consumer Finance,"Wilmington, Delaware",view,2152623
 NBHC,National Bank Holdings Corporation,Financials,Regional Banks,"Greenwood Village, Colorado",view,1475841
 NBTB,"NBT Bancorp, Inc.",Financials,Regional Banks,"Norwich, New York",view,790359
 NE,Noble Corporation,Energy,Oil & Gas Drilling,"Houston, Texas",view,1895262
@@ -390,6 +389,7 @@ OFG,OFG Bancorp,Financials,Regional Banks,"San Juan, Puerto Rico",view,1030469
 OGN,Organon & Co.,Health Care,Pharmaceuticals,"Jersey City, New Jersey",view,1821825
 OI,"O-I Glass, Inc.",Materials,"Metal, Glass & Plastic Containers","Perrysburg, Ohio",view,812074
 OII,"Oceaneering International, Inc.",Energy,Oil & Gas Equipment & Services,"Houston, Texas",view,73756
+OLN,Olin Corporation,Materials,Diversified Chemicals,"Clayton, Missouri",view,74303
 OMCL,Omnicell,Health Care,Health Care Technology,"Fort Worth, Texas",view,926326
 OPLN,"OPENLANE, Inc.",Industrials,Diversified Support Services,"Carmel, Indiana",view,1395942
 OSIS,"OSI Systems, Inc.",Information Technology,Electronic Equipment & Instruments,"Hawthorne, California",view,1039065
@@ -443,7 +443,6 @@ PTON,"Peloton Interactive, Inc.",Consumer Discretionary,Leisure Products,"New Yo
 PZZA,Papa John's Pizza,Consumer Discretionary,Restaurants,"Jeffersontown, Kentucky",view,901491
 QDEL,QuidelOrtho,Health Care,Health Care Supplies,"San Diego, California",view,1906324
 QNST,"QuinStreet, Inc.",Communication Services,Interactive Media & Services,"Foster City, California",view,1117297
-QRVO,Qorvo,Information Technology,Semiconductors,"Greensboro, North Carolina",view,1604778
 QTWO,"Q2 Holdings, Inc.",Information Technology,Application Software,"Austin, Texas",view,1410384
 RAMP,"LiveRamp Holdings, Inc.",Information Technology,Application Software,"San Francisco, California",view,733269
 RAL,Ralliant Corp,Information Technology,Electronic Equipment & Instruments,"New York City, New York",view,2041385
@@ -510,7 +509,7 @@ STBA,"S&T Bancorp, Inc.",Financials,Regional Banks,"Indiana, Pennsylvania",view,
 STC,Stewart Information Services Corporation,Financials,Property & Casualty Insurance,"Houston, Texas",view,94344
 STEP,StepStone Group,Financials,Asset Management & Custody Banks,"New York City, New York",view,1796022
 STRA,"Strategic Education, Inc.",Consumer Discretionary,Education Services,"Herndon, Virginia",view,1013934
-SUPN,"Supernus, Inc.",Health Care,Pharmaceuticals,"Rockville, Maryland",view,1625297
+SUPN,"Supernus, Inc.",Health Care,Pharmaceuticals,"Rockville, Maryland",view,1356576
 SXI,Standex International Corporation,Industrials,Industrial Machinery & Supplies & Components,"Salem, New Hampshire",view,310354
 SXT,Sensient Technologies,Materials,Specialty Chemicals,"Milwaukee, Wisconsin",view,310142
 TALO,"Talos Energy, Inc.",Energy,Oil & Gas Exploration & Production,"Houston, Texas",view,1724965
@@ -583,6 +582,7 @@ WERN,Werner Enterprises,Industrials,Cargo Ground Transportation,"Omaha, Nebraska
 WGO,"Winnebago Industries, Inc.",Consumer Discretionary,Automobile Manufacturers,"Eden Prairie, Minnesota",view,107687
 WHD,"Cactus, Inc.",Energy,Oil & Gas Equipment & Services,"Houston, Texas",view,1699136
 WINA,Winmark,Consumer Discretionary,Other Specialty Retail,"Minneapolis, Minnesota",view,908315
+WK,Workiva,Information Technology,Application Software,"Ames, Iowa",view,1445305
 WKC,World Kinect Corporation,Energy,Oil & Gas Refining & Marketing,"Doral, Florida",view,789460
 WLY,John Wiley & Sons,Communication Services,Publishing,"Hoboken, New Jersey",view,107140
 WOR,Worthington Enterprises,Industrials,Building Products,"Columbus, Ohio",view,108516

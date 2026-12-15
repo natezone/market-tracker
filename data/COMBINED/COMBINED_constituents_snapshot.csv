@@ -652,7 +652,7 @@ FN,Fabrinet,Information Technology,Electronic Manufacturing Services,S&P MidCap 
 FNB,FNB Corporation,Financials,Regional Banks,S&P MidCap 400
 FND,Floor & Decor,Consumer Discretionary,Home Improvement Retail,S&P MidCap 400
 FNF,Fidelity National Financial,Financials,Property & Casualty Insurance,S&P MidCap 400
-FORM,FormFactor,Information Technology,Semiconductor Materials & Equipment,"S&P MidCap 400, S&P SmallCap 600"
+FORM,FormFactor,Information Technology,Semiconductor Materials & Equipment,S&P MidCap 400
 FOUR,Shift4,Financials,Transaction & Payment Processing Services,S&P MidCap 400
 FR,First Industrial Realty Trust,Real Estate,Industrial REITs,S&P MidCap 400
 FTI,TechnipFMC,Energy,Oil & Gas Equipment & Services,S&P MidCap 400
@@ -860,7 +860,7 @@ TRU,TransUnion,Industrials,Research & Consulting Services,S&P MidCap 400
 TTC,Toro,Industrials,Agricultural & Farm Machinery,S&P MidCap 400
 TTEK,Tetra Tech,Industrials,Construction & Engineering,S&P MidCap 400
 TTMI,TTM Technologies,Information Technology,Electronic Manufacturing Services,S&P MidCap 400
-TXCP[35],Texas Capital Bancshares,Financials,Regional Banks,S&P MidCap 400
+TXCP,Texas Capital Bancshares[35],Financials,Regional Banks,S&P MidCap 400
 TXNM,TXNM Energy,Utilities,Electric Utilities,S&P MidCap 400
 TXRH,Texas Roadhouse,Consumer Discretionary,Restaurants,S&P MidCap 400
 UBSI,United Bankshares,Financials,Regional Banks,S&P MidCap 400
@@ -1289,6 +1289,7 @@ OFG,OFG Bancorp,Financials,Regional Banks,S&P SmallCap 600
 OGN,Organon & Co.,Health Care,Pharmaceuticals,S&P SmallCap 600
 OI,"O-I Glass, Inc.",Materials,"Metal, Glass & Plastic Containers",S&P SmallCap 600
 OII,"Oceaneering International, Inc.",Energy,Oil & Gas Equipment & Services,S&P SmallCap 600
+OLN,Olin Corporation,Materials,Diversified Chemicals,S&P SmallCap 600
 OMCL,Omnicell,Health Care,Health Care Technology,S&P SmallCap 600
 OPLN,"OPENLANE, Inc.",Industrials,Diversified Support Services,S&P SmallCap 600
 OSIS,"OSI Systems, Inc.",Information Technology,Electronic Equipment & Instruments,S&P SmallCap 600
@@ -1341,7 +1342,6 @@ PTON,"Peloton Interactive, Inc.",Consumer Discretionary,Leisure Products,S&P Sma
 PZZA,Papa John's Pizza,Consumer Discretionary,Restaurants,S&P SmallCap 600
 QDEL,QuidelOrtho,Health Care,Health Care Supplies,S&P SmallCap 600
 QNST,"QuinStreet, Inc.",Communication Services,Interactive Media & Services,S&P SmallCap 600
-QRVO,Qorvo,Information Technology,Semiconductors,S&P SmallCap 600
 QTWO,"Q2 Holdings, Inc.",Information Technology,Application Software,S&P SmallCap 600
 RAMP,"LiveRamp Holdings, Inc.",Information Technology,Application Software,S&P SmallCap 600
 RAL,Ralliant Corp,Information Technology,Electronic Equipment & Instruments,S&P SmallCap 600
@@ -1481,6 +1481,7 @@ WERN,Werner Enterprises,Industrials,Cargo Ground Transportation,S&P SmallCap 600
 WGO,"Winnebago Industries, Inc.",Consumer Discretionary,Automobile Manufacturers,S&P SmallCap 600
 WHD,"Cactus, Inc.",Energy,Oil & Gas Equipment & Services,S&P SmallCap 600
 WINA,Winmark,Consumer Discretionary,Other Specialty Retail,S&P SmallCap 600
+WK,Workiva,Information Technology,Application Software,S&P SmallCap 600
 WKC,World Kinect Corporation,Energy,Oil & Gas Refining & Marketing,S&P SmallCap 600
 WLY,John Wiley & Sons,Communication Services,Publishing,S&P SmallCap 600
 WOR,Worthington Enterprises,Industrials,Building Products,S&P SmallCap 600
