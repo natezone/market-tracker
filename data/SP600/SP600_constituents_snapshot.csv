@@ -6,7 +6,6 @@ ABCB,Ameris Bancorp,Financials,Regional Banks,"Atlanta, Georgia",view,351569
 ABG,Asbury Automotive Group,Consumer Discretionary,Automotive Retail,"Duluth, Georgia",view,1144980
 ABM,"ABM Industries, Inc.",Industrials,Environmental & Facilities Services,"New York City, New York",view,771497
 ABR,Arbor Realty Trust,Financials,Mortgage REITs,"Uniondale, New York",view,1253986
-ACA,"Arcosa, Inc.",Industrials,Construction & Engineering,"Dallas, Texas",view,1739445
 ACAD,Acadia Pharmaceuticals,Health Care,Pharmaceuticals,"San Diego, California",view,1070494
 ACHC,Acadia Healthcare,Health Care,Health Care Facilities,"Franklin, Tennessee",view,1520697
 ACIW,ACI Worldwide,Information Technology,Application Software,"Miami, Florida",view,935036
@@ -242,6 +241,7 @@ HCI,"HCI Group, Inc.",Financials,Property & Casualty Insurance,"Tampa, Florida",
 HCSG,"Healthcare Services Group, Inc.",Industrials,Environmental & Facilities Services,"Bensalem Township, Pennsylvania",view,731012
 HE,"Hawaiian Electric Industries, Inc.",Utilities,Electric Utilities,"Honolulu, Hawaii",view,354707
 HFWA,Heritage Financial Corporation,Financials,Regional Banks,"Olympia, Washington",view,1046025
+HHH,Howard Hughes Holdings,Real Estate,Real Estate Development,"The Woodlands, Texas",view,1981792
 HIW,Highwoods Properties,Real Estate,Office REITs,"Raleigh, North Carolina",view,921082
 HLIT,Harmonic Inc.,Information Technology,Communications Equipment,"San Jose, California",view,851310
 HLX,"Helix Energy Solutions Group, Inc.",Energy,Oil & Gas Equipment & Services,"Houston, Texas",view,866829
