@@ -5,7 +5,6 @@ AAT,American Assets Trust,Real Estate,Diversified REITs,"San Diego, California",
 ABCB,Ameris Bancorp,Financials,Regional Banks,"Atlanta, Georgia",view,351569
 ABG,Asbury Automotive Group,Consumer Discretionary,Automotive Retail,"Duluth, Georgia",view,1144980
 ABM,"ABM Industries, Inc.",Industrials,Environmental & Facilities Services,"New York City, New York",view,771497
-ABR,Arbor Realty Trust,Financials,Mortgage REITs,"Uniondale, New York",view,1253986
 ACAD,Acadia Pharmaceuticals,Health Care,Pharmaceuticals,"San Diego, California",view,1070494
 ACHC,Acadia Healthcare,Health Care,Health Care Facilities,"Franklin, Tennessee",view,1520697
 ACIW,ACI Worldwide,Information Technology,Application Software,"Miami, Florida",view,935036
@@ -58,6 +57,7 @@ ATEN,"A10 Networks, Inc.",Information Technology,Systems Software,"San Jose, Cal
 ATMU,Atmus Filtration Technologies Inc.,Industrials,Industrial Machinery & Supplies & Components,"Nashville, Tennessee",view,1921963
 AUB,"Atlantic Union Bankshares, Corp.",Financials,Regional Banks,"Richmond, Virginia",view,883948
 AVA,Avista Corporation,Utilities,Multi-Utilities,"Spokane, Washington",view,104918
+AVPT,AvePoint,Information Technology,Systems Software,"Jersey City, New Jersey",view,1777921
 AWI,"Armstrong World Industries, Inc.",Industrials,Building Products,"Lancaster, Pennsylvania",view,7431
 AWR,American States Water Company,Utilities,Water Utilities,"San Dimas, California",view,1056903
 AX,"Axos Financial, Inc.",Financials,Regional Banks,"Las Vegas, Nevada",view,1299709
@@ -219,7 +219,6 @@ GBX,"The Greenbrier Companies, Inc.",Industrials,Construction Machinery & Heavy 
 GEO,"GEO Group, Inc.",Industrials,Environmental & Facilities Services,"Boca Raton, Florida",view,923796
 GFF,Griffon Corporation,Industrials,Building Products,"New York City, New York",view,50725
 GIII,"G-III Apparel Group, Ltd.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods","New York City, New York",view,821002
-GKOS,Glaukos Corp.,Health Care,Health Care Equipment,"San Clemente, California",view,1192448
 GNL,"Global Net Lease, Inc.",Real Estate,Diversified REITs,"New York City, New York",view,1526113
 GNW,"Genworth Financial, Inc.",Financials,Multi-line Insurance,"Henrico County, Virginia",view,1276520
 GO,Grocery Outlet,Consumer Staples,Food Retail,"Emeryville, California",view,1771515
@@ -255,6 +254,7 @@ HTH,Hilltop Holdings Inc.,Financials,Regional Banks,"Dallas, Texas",view,1265131
 HTLD,"Heartland Express, Inc.",Industrials,Cargo Ground Transportation,"North Liberty, Iowa",view,799233
 HTO,H2O America,Utilities,Water Utilities,"San Jose, California",view,766829
 HUBG,"Hub Group, Inc.",Industrials,Air Freight & Logistics,"Oak Brook, Illinois",view,940942
+HURN,Huron Consulting Group,Industrials,Research & Consulting Services,"Chicago, Illinois",view,1289848
 HWKN,"Hawkins, Inc.",Materials,Commodity Chemicals,"Roseville, Minnesota",view,46250
 HZO,"MarineMax, Inc.",Consumer Discretionary,Other Specialty Retail,"Clearwater, Florida",view,1057060
 IART,Integra Lifesciences Holdings,Health Care,Health Care Equipment,"Princeton, New Jersey",view,917520
@@ -263,7 +263,6 @@ ICHR,"Ichor Holdings, Ltd.",Information Technology,Semiconductor Materials & Equ
 ICUI,ICU Medical,Health Care,Health Care Supplies,"San Clemente, California",view,883984
 IIPR,"Innovative Industrial Properties, Inc.",Real Estate,Industrial REITs,"Park City, Utah",view,1677576
 INDB,Independent Bank Corp.,Financials,Regional Banks,"Rockland, Massachusetts",view,776901
-INDV,Indivior,Health Care,Pharmaceuticals,"Chesterfield County, Virginia",view,1625297
 INSP,"Inspire Medical Systems, Inc.",Health Care,Health Care Equipment,"Golden Valley, Minnesota",view,1609550
 INSW,"International Seaways, Inc.",Energy,Oil & Gas Storage & Transportation,"New York City, New York",view,1679049
 INVA,"Innoviva, Inc.",Health Care,Pharmaceuticals,"Burlingame, California",view,1080014
@@ -310,6 +309,7 @@ LKQ,LKQ Corporation,Consumer Discretionary,Distributors,"Nashville, Tennessee",v
 LMAT,LeMaitre Vascular,Health Care,Health Care Equipment,"Burlington, Massachusetts",view,1158895
 LNC,Lincoln Financial,Financials,Multi-line Insurance,"Radnor, Pennsylvania",view,59558
 LNN,Lindsay Corporation,Materials,Agricultural & Farm Machinery,"Omaha, Nebraska",view,836157
+LOAR,"Loar Holdings, Inc.",Industrials,Aerospace & Defense,"White Plains, New York",view,2000178
 LPG,Dorian LPG Ltd.,Energy,Oil & Gas Storage & Transportation,"Stamford, Connecticut",view,1596993
 LQDA,Liquidia Corporation,Health Care,Pharmaceuticals,"Morrisville, North Carolina",view,1819576
 LQDT,"Liquidity Services, Inc.",Industrials,Diversified Support Services,"Bethesda, Maryland",view,1235468
@@ -318,7 +318,6 @@ LTC,"LTC Properties, Inc.",Real Estate,Health Care REITs,"Westlake Village, Cali
 LTH,"Life Time Group Holdings, Inc.",Consumer Discretionary,Leisure Facilities,"Chanhassen, Minnesota",view,1869198
 LUMN,Lumen Technologies,Communication Services,Alternative Carriers,"Monroe, Louisiana",view,18926
 LW,Lamb Weston,Consumer Staples,Packaged Foods & Meats,"Eagle, Idaho",view,1679273
-LXP,Lexington Realty Trust,Real Estate,Diversified REITs,"New York City, New York",view,910108
 LYFT,"Lyft, Inc.",Industrials,Passenger Ground Transportation,"San Francisco, California",view,1759509
 LZ,"LegalZoom.com, Inc.",Industrials,Research & Consulting Services,"Mountain View, California",view,1286139
 LZB,"La-Z-Boy, Inc.",Consumer Discretionary,Home Furnishings,"Monroe, Michigan",view,57131
@@ -337,6 +336,7 @@ MD,Pediatrix Medical Group,Health Care,Health Care Services,"Sunrise, Florida",v
 MDU,"MDU Resources Group, Inc.",Utilities,Multi-Utilities,"Bismarck, North Dakota",view,67716
 MFP,"Midera Food Processing, Inc.",Industrials,Industrial Machinery & Supplies & Components,"Elgin, Illinois",view,2088281
 MGEE,"MGE Energy, Inc.",Utilities,Electric Utilities,"Madison, Wisconsin",view,1161728
+MGRC,McGrath RentCorp,Industrials,Environmental & Facilities Services,"Livermore, California",view,752714
 MGY,"Magnolia Oil & Gas, Corp.",Energy,Oil & Gas Exploration & Production,"Houston, Texas",view,1698990
 MHK,Mohawk Industries,Consumer Discretionary,Home Furnishings,"Calhoun, Georgia",view,851968
 MHO,"M/I Homes, Inc.",Consumer Discretionary,Homebuilding,"Columbus, Ohio",view,799292
@@ -351,6 +351,7 @@ MRP,"Millrose Properties, Inc.",Real Estate,Single-Family Residential REITs,"Che
 MRTN,"Marten Transport, Ltd.",Industrials,Cargo Ground Transportation,"Mondovi, Wisconsin",view,799167
 MSEX,Middlesex Water Company,Utilities,Water Utilities,"Iselin, New Jersey",view,66004
 MSGK,MSG Knickerbockers Corp.,Communication Services,Movies & Entertainment,"New York City, New York",view,1636519
+MSGR,MSG Rangers Corp.,Communication Services,Movies & Entertainment,"New York City, New York",view,2132873
 MTCH,Match Group,Communication Services,Interactive Media & Services,"Dallas, Texas",view,891103
 MTH,Meritage Homes Corporation,Consumer Discretionary,Homebuilding,"Scottsdale, Arizona",view,833079
 MTRN,Materion Corp.,Materials,Diversified Metals & Mining,"Mayfield Heights, Ohio",view,1104657
@@ -444,7 +445,6 @@ PZZA,Papa John's Pizza,Consumer Discretionary,Restaurants,"Jeffersontown, Kentuc
 QDEL,QuidelOrtho,Health Care,Health Care Supplies,"San Diego, California",view,1906324
 QNST,"QuinStreet, Inc.",Communication Services,Interactive Media & Services,"Foster City, California",view,1117297
 QTWO,"Q2 Holdings, Inc.",Information Technology,Application Software,"Austin, Texas",view,1410384
-RAMP,"LiveRamp Holdings, Inc.",Information Technology,Application Software,"San Francisco, California",view,733269
 RAL,Ralliant Corp,Information Technology,Electronic Equipment & Instruments,"New York City, New York",view,2041385
 RCUS,"Arcus Biosciences, Inc.",Health Care,Biotechnology,"Hayward, California",view,1724521
 RDN,"Radian Group, Inc.",Financials,Property & Casualty Insurance,"Philadelphia, Pennsylvania",view,890926
@@ -509,7 +509,7 @@ STBA,"S&T Bancorp, Inc.",Financials,Regional Banks,"Indiana, Pennsylvania",view,
 STC,Stewart Information Services Corporation,Financials,Property & Casualty Insurance,"Houston, Texas",view,94344
 STEP,StepStone Group,Financials,Asset Management & Custody Banks,"New York City, New York",view,1796022
 STRA,"Strategic Education, Inc.",Consumer Discretionary,Education Services,"Herndon, Virginia",view,1013934
-SUPN,"Supernus, Inc.",Health Care,Pharmaceuticals,"Rockville, Maryland",view,1356576
+SUPN,"Supernus, Inc",Health Care,Pharmaceuticals,"Chesterfield County, Virginia",view,1625297
 SXI,Standex International Corporation,Industrials,Industrial Machinery & Supplies & Components,"Salem, New Hampshire",view,310354
 SXT,Sensient Technologies,Materials,Specialty Chemicals,"Milwaukee, Wisconsin",view,310142
 TALO,"Talos Energy, Inc.",Energy,Oil & Gas Exploration & Production,"Houston, Texas",view,1724965
