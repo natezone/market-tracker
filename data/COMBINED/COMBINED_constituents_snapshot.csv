@@ -392,7 +392,7 @@ RVTY,Revvity,Health Care,Health Care Equipment,S&P 500
 HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage,S&P 500
 RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,S&P 500
 ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,S&P 500
-ROIV,Roivant Sciences,Health Care,Biotechnology,"S&P 500, S&P MidCap 400"
+ROIV,Roivant Sciences,Health Care,Biotechnology,S&P 500
 ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,S&P 500
 ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,S&P 500
 ROST,Ross Stores,Consumer Discretionary,Apparel Retail,S&P 500
@@ -722,6 +722,7 @@ LOPE,Grand Canyon Education,Consumer Discretionary,Education Services,S&P MidCap
 LPX,Louisiana-Pacific,Industrials,Building Products,S&P MidCap 400
 LSCC,Lattice Semiconductor,Information Technology,Semiconductors,S&P MidCap 400
 LSTR,Landstar System,Industrials,Cargo Ground Transportation,S&P MidCap 400
+LTH,"Life Time, Inc.",Consumer Discretionary,Leisure Facilities,"S&P MidCap 400, S&P SmallCap 600"
 M,Macy's,Consumer Discretionary,Broadline Retail,S&P MidCap 400
 MANH,Manhattan Associates,Information Technology,Application Software,S&P MidCap 400
 MAT,Mattel,Consumer Discretionary,Leisure Products,S&P MidCap 400
@@ -846,6 +847,7 @@ SUI,Sun Communities,Real Estate,Single-Family Residential REITs,S&P MidCap 400
 SWX,Southwest Gas Corp,Utilities,Gas Utilities,S&P MidCap 400
 SYNA,Synaptics,Information Technology,Semiconductors,S&P MidCap 400
 TEX,Terex,Industrials,Construction Machinery & Heavy Transportation Equipment,S&P MidCap 400
+TGTX,TG Therapeutics,Health Care,Biotechnology,"S&P MidCap 400, S&P SmallCap 600"
 THC,Tenet Health,Health Care,Health Care Facilities,S&P MidCap 400
 THG,Hanover Insurance,Financials,Property & Casualty Insurance,S&P MidCap 400
 THO,Thor Industries,Consumer Discretionary,Leisure Products,S&P MidCap 400
@@ -886,7 +888,6 @@ WCC,WESCO International,Industrials,Trading Companies & Distributors,S&P MidCap 
 WEX,WEX Inc.,Financials,Transaction & Payment Processing Services,S&P MidCap 400
 WFRD,Weatherford International,Energy,Oil & Gas Equipment & Services,S&P MidCap 400
 WH,Wyndham Hotels & Resorts,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",S&P MidCap 400
-WHR,Whirlpool Corporation,Consumer Discretionary,Household Appliances,S&P MidCap 400
 WING,Wingstop,Consumer Discretionary,Restaurants,S&P MidCap 400
 WLK,Westlake Corporation,Materials,Specialty Chemicals,S&P MidCap 400
 WMG,Warner Music Group,Communication Services,Movies & Entertainment,S&P MidCap 400
@@ -1216,7 +1217,6 @@ LQDA,Liquidia Corporation,Health Care,Pharmaceuticals,S&P SmallCap 600
 LQDT,"Liquidity Services, Inc.",Industrials,Diversified Support Services,S&P SmallCap 600
 LRN,"Stride, Inc.",Consumer Discretionary,Education Services,S&P SmallCap 600
 LTC,"LTC Properties, Inc.",Real Estate,Health Care REITs,S&P SmallCap 600
-LTH,"Life Time Group Holdings, Inc.",Consumer Discretionary,Leisure Facilities,S&P SmallCap 600
 LUMN,Lumen Technologies,Communication Services,Alternative Carriers,S&P SmallCap 600
 LW,Lamb Weston,Consumer Staples,Packaged Foods & Meats,S&P SmallCap 600
 LYFT,"Lyft, Inc.",Industrials,Passenger Ground Transportation,S&P SmallCap 600
@@ -1419,7 +1419,6 @@ TDW,"Tidewater, Inc.",Energy,Oil & Gas Equipment & Services,S&P SmallCap 600
 TENB,"Tenable, Inc.",Information Technology,Application Software,S&P SmallCap 600
 TFIN,"Triumph Bancorp, Inc.",Financials,Regional Banks,S&P SmallCap 600
 TFX,Teleflex,Health Care,Health Care Equipment,S&P SmallCap 600
-TGTX,"TG Therapeutics, Inc.",Health Care,Biotechnology,S&P SmallCap 600
 THRM,Gentherm Incorporated,Consumer Discretionary,Automotive Parts & Equipment,S&P SmallCap 600
 TILE,"Interface, Inc.",Industrials,Office Services & Supplies,S&P SmallCap 600
 TMDX,"TransMedics Group, Inc.",Health Care,Health Care Equipment,S&P SmallCap 600

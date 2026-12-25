@@ -219,6 +219,7 @@ LOPE,Grand Canyon Education,Consumer Discretionary,Education Services,"Phoenix, 
 LPX,Louisiana-Pacific,Industrials,Building Products,"Nashville, Tennessee",reports
 LSCC,Lattice Semiconductor,Information Technology,Semiconductors,"Hillsboro, Oregon",reports
 LSTR,Landstar System,Industrials,Cargo Ground Transportation,"Jacksonville, Florida",reports
+LTH,"Life Time, Inc.",Consumer Discretionary,Leisure Facilities,"Chanhassen, Minnesota",reports
 M,Macy's,Consumer Discretionary,Broadline Retail,"New York City, New York",reports
 MANH,Manhattan Associates,Information Technology,Application Software,"Atlanta, Georgia",reports
 MAT,Mattel,Consumer Discretionary,Leisure Products,"El Segundo, California",reports
@@ -303,7 +304,6 @@ RIG,Transocean,Energy,Oil & Gas Drilling[29],"Steinhausen, Switzerland",reports
 RLI,RLI Corp.,Financials,Property & Casualty Insurance,"Peoria, Illinois",reports
 RMBS,Rambus,Information Technology,Semiconductors,"San Jose, California",reports
 RNR,RenaissanceRe,Financials,Reinsurance,Bermuda,reports
-ROIV,Roivant Sciences,Health Care,Biotechnology,"London, United Kingdom",reports
 RPM,RPM International,Materials,Specialty Chemicals,"Medina, Ohio",reports
 RRC,Range Resources,Energy,Oil & Gas Exploration & Production,"Fort Worth, Texas",reports
 RRX,Regal Rexnord,Industrials,Electrical Components & Equipment,"Milwaukee, Wisconsin[30]",reports
@@ -344,6 +344,7 @@ SUI,Sun Communities,Real Estate,Single-Family Residential REITs,"Southfield, Mic
 SWX,Southwest Gas Corp,Utilities,Gas Utilities,"Las Vegas, Nevada",reports
 SYNA,Synaptics,Information Technology,Semiconductors,"San Jose, California",reports
 TEX,Terex,Industrials,Construction Machinery & Heavy Transportation Equipment,"Norwalk, Connecticut",reports
+TGTX,TG Therapeutics,Health Care,Biotechnology,"Morrisville, North Carolina",reports
 THC,Tenet Health,Health Care,Health Care Facilities,"Dallas, Texas",reports
 THG,Hanover Insurance,Financials,Property & Casualty Insurance,"Worcester, Massachusetts",reports
 THO,Thor Industries,Consumer Discretionary,Leisure Products,"Elkhart, Indiana",reports
@@ -384,7 +385,6 @@ WCC,WESCO International,Industrials,Trading Companies & Distributors,"Pittsburgh
 WEX,WEX Inc.,Financials,Transaction & Payment Processing Services,"Portland, Maine[37]",reports
 WFRD,Weatherford International,Energy,Oil & Gas Equipment & Services,"Houston, Texas",reports
 WH,Wyndham Hotels & Resorts,Consumer Discretionary,"Hotels, Resorts & Cruise Lines","Parsippany, New Jersey",reports
-WHR,Whirlpool Corporation,Consumer Discretionary,Household Appliances,"Benton Harbor, Michigan",reports
 WING,Wingstop,Consumer Discretionary,Restaurants,"Addison, Texas",reports
 WLK,Westlake Corporation,Materials,Specialty Chemicals,"Houston, Texas",reports
 WMG,Warner Music Group,Communication Services,Movies & Entertainment,"New York City, New York",reports
